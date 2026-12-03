@@ -1,0 +1,6 @@
+Model,Accuracy (%),Weighted F1,Macro F1,CV Macro F1
+Decision Tree,65.97,0.652,0.67,0.75
+Random Forest,70.83,0.703,0.717,0.765
+Perceptron,68.06,0.676,0.691,0.734
+Logistic Regression,70.14,0.697,0.711,0.759
+Neural Network,68.75,0.685,0.699,0.746
